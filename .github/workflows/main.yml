@@ -1,0 +1,9 @@
+.github/
+  workflows/
+    build-vst.yml
+CMakeLists.txt
+Source/
+  PluginProcessor.h
+  PluginProcessor.cpp
+  PluginEditor.h
+  PluginEditor.cpp
